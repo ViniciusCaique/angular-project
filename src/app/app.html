@@ -1,13 +1,4 @@
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
-<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
-<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
-<!-- * * * * * * * to get started with your project! * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-
-<style>
+<!-- <style>
   :host {
     --bright-blue: oklch(51.01% 0.274 263.83);
     --electric-violet: oklch(53.18% 0.28 296.97);
@@ -328,7 +319,7 @@
       </div>
     </div>
   </div>
-</main>
+</main> -->
 
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
@@ -338,7 +329,49 @@
 <!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
-<p>test</p>
-<a routerLink="/users/profile">Test</a>
+<nav class="border-b border-gray-200 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <div class="shrink-0">
+        <a routerLink="/" class="text-xl font-bold text-gray-900">
+          YourApp
+        </a>
+      </div>
+      
+      <div class="flex gap-8 justify-start">
+        <a 
+          routerLink="/home" 
+          routerLinkActive="text-blue-600 font-medium"
+          class="text-gray-600 hover:text-gray-900 transition-colors duration-200"
+        >
+          Home
+        </a>
+        <a 
+          routerLink="/users" 
+          routerLinkActive="text-blue-600 font-medium"
+          class="text-gray-600 hover:text-gray-900 transition-colors duration-200"
+        >
+          Users
+        </a>
+        <a 
+          routerLink="/users/profile" 
+          routerLinkActive="text-blue-600 font-medium"
+          class="text-gray-600 hover:text-gray-900 transition-colors duration-200"
+        >
+          Profile
+        </a>
+      </div>
+      
+      <div class="flex gap-4">
+        <button class="text-gray-600 hover:text-gray-900 transition-colors duration-200">
+          Sign In
+        </button>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-200">
+          Sign Up
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
 
 <router-outlet />
